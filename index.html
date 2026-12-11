@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OGI Genomics Core | Mass Eye and Ear · Mass General Brigham</title>
+
+<meta name="description" content="The Ocular Genomics Institute (OGI) Genomics Core at Mass Eye and Ear: sample processing, Sanger and Illumina NGS sequencing, library preparation and instrumentation in a CLIA-certified environment.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Utility bar -->
+<div class="utility">
+  <div class="wrap utility-in">
+    <span><b>Mass General Brigham</b> <span class="sep">|</span> Mass Eye and Ear <span class="sep">|</span> Ocular Genomics Institute</span>
+    <span class="util-links">
+      <span id="statusPill" class="pill"><span class="dot"></span><span id="statusText">Checking hours…</span></span>
+      <a href="mailto:ogicore@meei.harvard.edu">ogicore@meei.harvard.edu</a>
+    </span>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header" id="top">
+  <div class="wrap header-in">
+    <a class="brand" href="#home" data-go="home" aria-label="OGI Genomics Core home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M12 4c0 10 16 10 16 16s-16 6-16 16" /><path d="M28 4c0 10-16 10-16 16s16 6 16 16" /><path d="M14 9h12M14 31h12M17 15h6M17 25h6"/></svg>
+      <span><span class="brand-top">Ocular Genomics Institute</span><span class="brand-name">Genomics Core</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#home" data-go="home" class="nav-home">🏠 Home</a>
+      <a href="#about" data-go="about">About Us</a>
+      <a href="#processing" data-go="processing">Sample Processing</a>
+      <div class="has-menu">
+        <a href="#sequencing" data-go="sequencing">Sequencing <span class="caret">▾</span></a>
+        <div class="menu">
+          <a href="#sanger" data-go="sanger">Sanger</a>
+          <a href="#ngs" data-go="ngs">NGS overview</a>
+          <a href="#seqonly" data-go="seqonly">Sequencing only</a>
+          <a href="#libprep" data-go="libprep">Library prep &amp; sequencing</a>
+        </div>
+      </div>
+      <a href="#instruments" data-go="instruments">Instrumentation</a>
+      <div class="has-menu">
+        <a href="#planner" data-go="planner">Plan &amp; Price <span class="caret">▾</span></a>
+        <div class="menu">
+          <a href="#planner" data-go="planner">Project planner</a>
+          <a href="#pricing" data-go="pricing">Pricing &amp; estimator</a>
+                  </div>
+      </div>
+      <a href="#tools" data-go="tools">Free Lab Tools</a>
+      <a href="#find" data-go="find">Find Us</a>
+      <a href="#contact" data-go="contact">Contact</a>
+      <a class="nav-order" target="_blank" rel="noopener" data-order>Order on MGB ↗</a>
+    </nav>
+    <button class="search-btn" id="searchBtn" aria-label="Search the site (Ctrl K)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><kbd>Ctrl K</kbd></button>
+    <a class="btn btn-order" target="_blank" rel="noopener" data-order>Order on MGB ↗</a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HOME / ABOUT ============ -->
+<section class="view" id="v-home" data-view="home">
+  <div class="hero">
+    <canvas id="helix" aria-hidden="true"></canvas>
+    <div class="wrap hero-in">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Mass Eye and Ear · CLIA-certified · Est. 2013</p>
+        <h1>From sample to sequence, <span>in one place.</span></h1>
+        <p class="lead">The OGI Genomics Core handles sample processing, Sanger and Illumina sequencing, and analysis for Mass Eye and Ear investigators and affiliates, with one point of contact from planning to data.</p>
+        <div class="hero-cta">
+          <a class="btn btn-light" target="_blank" rel="noopener" data-order>Order on MGB ↗</a>
+          <a class="btn btn-ghost" href="#pricing" data-go="pricing">Estimate a project</a>
+          <button class="btn btn-ghost" data-open-chat>Ask a question</button>
+          <a class="btn btn-ghost" href="#find" data-go="find">📍 How to find us</a>
+          <button class="btn btn-ghost" data-open-dates>📅 Next drop-off dates</button>
+        </div>
+      </div>
+      <div class="hero-nodes photo-nodes" aria-label="Explore services">
+        <a class="node" href="#about" data-go="about" style="--i:0;--bg:url(img/lab-2.jpg)"><b>About Us</b><small>Mission, history, team</small></a>
+        <a class="node" href="#processing" data-go="processing" style="--i:0;--bg:url(img/team-freezer.jpg)"><b>Sample Processing</b><small>DNA/RNA, plasma, biobank</small></a>
+        <a class="node" href="#sanger" data-go="sanger" style="--i:1;--bg:url(img/sanger-run.jpg)"><b>Sanger</b><small>Next-day results</small></a>
+        <a class="node" href="#ngs" data-go="ngs" style="--i:2;--bg:url(img/sequencer.jpg)"><b>NGS</b><small>MiSeq · NovaSeq 6000</small></a>
+        <a class="node" href="#libprep" data-go="libprep" style="--i:3;--bg:url(img/lab-1.jpg)"><b>Library Prep</b><small>Amplicon, RNA, WGS, GEDi</small></a>
+        <a class="node" href="#instruments" data-go="instruments" style="--i:4;--bg:url(img/bench.jpg)"><b>Instrumentation</b><small>Self-service after training</small></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap stats reveal">
+    <div class="stat"><b data-count="2013">2013</b><span>Established</span></div>
+    <div class="stat"><b>QV <span data-count="50.1" data-dec="1">50.1</span></b><span>Mean Sanger quality</span></div>
+    <div class="stat"><b>&gt;<span data-count="1000">1000</span> bp</b><span>Typical plasmid read length</span></div>
+    <div class="stat"><b data-count="24" data-suffix="/7">24/7</b><span>Monitored freezers</span></div>
+  </div>
+
+  <div class="wrap layout home-layout">
+    <div class="content">
+      <div class="today reveal" id="todayCard">
+        <div class="today-h"><span class="badge">Today at the core</span><span id="todayDate"></span></div>
+        <div class="today2">
+          <div class="tg-drop"><small>Drop-off window</small><b id="dropStatus">—</b><span id="dropSub"></span><button class="btn btn-ghost-dark" data-open-dates>📅 Full schedule</button></div>
+          <div class="tg-list" id="todayList"></div>
+        </div>
+        
+      </div>
+
+      <div class="home-about reveal">
+        <div class="ha-text">
+          <p class="eyebrow-dark">About the core</p>
+          <h2>Genomics support for Mass Eye and Ear research</h2>
+          <p>The OGI Genomics Core was established in 2013 by the Mass Eye and Ear Department of Ophthalmology, with support from NEI P30 grant EY014104. We handle projects from sample preparation through sequencing and analysis, in collaboration with the MEEI Bioinformatics Center, all in a CLIA-certified environment.</p>
+          <a class="btn btn-primary" href="#about" data-go="about">More about us →</a>
+        </div>
+        <div class="ha-points">
+          <div><span>🏥</span><b>CLIA-certified</b><small>The same quality standards as our clinical diagnostic testing</small></div>
+          <div><span>🤝</span><b>One point of contact</b><small>From project planning to final data</small></div>
+          <div><span>🧬</span><b>Sample to sequence</b><small>Extraction, QC, library prep, sequencing and analysis</small></div>
+        </div>
+      </div>
+      <div class="reveal" data-toolstrip="planner,ready,flowcell,molarity,ids,sanger" data-title="Free lab tools"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="view" id="v-about" data-view="about" hidden>
+  <div class="page-hero photo" style="--bg:url(img/lab-2.jpg)"><div class="wrap"><p class="crumb">About us</p><h1>About the OGI Genomics Core</h1><p>A CLIA-certified genomics core at Mass Eye and Ear, supporting investigators since 2013.</p></div></div>
+  <div class="wrap layout">
+    <div class="content">
+      <h2 class="reveal">Our mission</h2>
+      <p class="reveal">We deliver high-quality genomic services that keep up with what researchers need. We get to know each project, then support it from planning through final analysis. Because you have one point of contact, we can catch problems before they cost you time or funding. Everything from sample preparation through sequencing and analysis, done in collaboration with the MEEI Bioinformatics Center, happens in a CLIA-certified environment.</p>
+
+      <div class="cards3">
+        <a class="card reveal" href="#processing" data-go="processing">
+          <img src="img/team-freezer.jpg" alt="Core staff reviewing samples at the freezers" loading="lazy">
+          <div><h3>Sample Processing</h3><p>DNA/RNA extraction, plasma and serum isolation, and buffy coat collection. Every sample is barcoded and tracked in our LIMS.</p><span class="more">Learn more →</span></div>
+        </a>
+        <a class="card reveal" href="#sanger" data-go="sanger">
+          <img src="img/sanger-run.jpg" alt="Loading the SeqStudio Flex genetic analyzer" loading="lazy">
+          <div><h3>Sequencing</h3><p>Next-day Sanger on the SeqStudio Flex, plus Illumina library prep and sequencing on MiSeq and NovaSeq 6000.</p><span class="more">Learn more →</span></div>
+        </a>
+        <a class="card reveal" href="#instruments" data-go="instruments">
+          <img src="img/lab-2.jpg" alt="Core staff preparing samples at the bench" loading="lazy">
+          <div><h3>Instrumentation</h3><p>TapeStation, Qubit, NanoDrop, Covaris, PippinHT, qPCR and a thermocycler bank, all available after training.</p><span class="more">Learn more →</span></div>
+        </a>
+      </div>
+
+      <h2 class="reveal">History</h2>
+      <p class="reveal">The Mass Eye and Ear Department of Ophthalmology established the OGI Genomics Core in April 2013, with support from NEI P30 grant EY014104, to bring advanced genomics methods to MEE investigators and affiliates. As a CLIA-certified lab that runs diagnostic testing for MEEI clinicians, we hold research projects to the same standard, from specimen collection and accessioning through NGS and bioinformatics.</p>
+
+      <div class="ack reveal">
+        <div>
+          <h3>Acknowledge the core</h3>
+          <p>Please include this statement in all publications and presentations that use our services. It supports our NEI reporting and keeps the core running.</p>
+          <blockquote id="ackText"></blockquote>
+        </div>
+        <button class="btn btn-primary copy-ack">Copy statement</button>
+      </div>
+    </div>
+    <aside class="sidebar" data-sidebar></aside>
+  </div>
+</section>
+
+<!-- ============ SAMPLE PROCESSING ============ -->
+<section class="view" id="v-processing" data-view="processing" hidden>
+  <div class="page-hero photo" style="--bg:url(img/team-freezer.jpg)"><div class="wrap"><p class="crumb">Services</p><h1>Sample Processing</h1><p>Every sample is accessioned and barcoded on arrival so it's tracked through the whole workflow.</p></div></div>
+  <div class="wrap layout">
+    <div class="content">
+      <div class="split reveal">
+        <div>
+          <h2>Automated nucleic acid purification</h2>
+          <p>Our <b>QIAsymphony SP</b> automates purification of genomic DNA, cell-free circulating DNA and RNA from whole blood, tissue or buccal samples. The resulting nucleic acids work with most downstream assays, including real-time PCR, digital PCR and NGS, and every sample stays traceable in our Progeny LIMS.</p>
+        </div>
+        <img class="rounded" src="img/team-freezer.jpg" alt="Core staff checking a sample sheet at the freezers" loading="lazy">
+      </div>
+
+      <div class="tabs reveal" data-tabs>
+        <div class="tablist" role="tablist">
+          <button role="tab" aria-selected="true">Nucleic acid extraction</button>
+          <button role="tab">Whole blood processing</button>
+          <button role="tab">Storage &amp; retrieval</button>
+        </div>
+        <div class="tabpanel">
+          <p>We extract DNA from fresh whole blood collected in <b>purple-top EDTA tubes</b>, and RNA from <b>PAXgene tubes</b>. RNA is processed in batches of 48; PAXgene tubes are held at −80 °C until then.</p>
+          <p>Each sample is checked with a fluorometric assay to confirm at least <b>20 ng/µL or 2 µg per aliquot</b>.</p>
+        </div>
+        <div class="tabpanel" hidden>
+          <p>Plasma, serum and buffy coat samples are processed <b>as soon as they arrive</b>, ideally within one hour of the blood draw. They go straight into one of our −80 °C freezers unless you ask for long-term storage.</p>
+        </div>
+        <div class="tabpanel" hidden>
+          <p>We offer secure storage and retrieval for samples used downstream in the core. Samples we extract stay in the LIMS, which records their freezer locations. Freezers are <b>monitored 24/7</b> and staff are on call.</p>
+          <p>Retrieval requests need authorization from the study investigator.</p>
+        </div>
+      </div>
+
+      <h2 class="reveal">How to drop off blood samples</h2>
+      <div class="reveal" data-flyer="blood"></div>
+
+      <h2 class="reveal">Prices</h2>
+      <div class="reveal" data-pricetable="Sample Processing"></div>
+      <div class="ack ack-mini reveal"><div><h3>Acknowledge the core</h3><p>Please include this in publications and presentations that use this service. It supports our NEI reporting.</p><blockquote data-ack></blockquote></div><button class="btn btn-light copy-ack">Copy statement</button></div>
+    </div>
+    <aside class="sidebar" data-sidebar></aside>
+  </div>
+</section>
+
+<!-- ============ SEQUENCING OVERVIEW ============ -->
+<section class="view" id="v-sequencing" data-view="sequencing" hidden>
+  <div class="page-hero photo" style="--bg:url(img/sequencer.jpg)"><div class="wrap"><p class="crumb">Services</p><h1>Sequencing</h1><p>Sanger and Illumina next-generation sequencing, from single tubes to full flow cells.</p></div></div>
+  <div class="wrap layout">
+    <div class="content">
+      <p class="reveal">We offer library prep for amplicon, plasmid, whole exome, whole genome and selective exon-capture sequencing, including our ocular disease gene panel (RetNeT, glaucoma, optic neuropathy, mitochondrial DNA). We can also load libraries or pools you've already prepared onto our MiSeq or NovaSeq to your specifications. For a custom project, contact us for a consultation.</p>
+      <div class="choose reveal">
+        <a href="#sanger" data-go="sanger" class="choice"><span>🧬</span><b>Sanger sequencing</b><small>Single tubes or 96-well plates · next-day results</small></a>
+        <a href="#seqonly" data-go="seqonly" class="choice"><span>⚡</span><b>Sequencing only</b><small>You bring the pooled library, we sequence it</small></a>
+        <a href="#libprep" data-go="libprep" class="choice"><span>🧫</span><b>Library prep + sequencing</b><small>We prep, QC and sequence</small></a>
+        <a href="#tools" data-go="tools" class="choice"><span>🧭</span><b>Not sure?</b><small>Use the flow cell finder</small></a>
+      </div>
+      <div class="video reveal">
+        <h3>How Illumina sequencing by synthesis works</h3>
+        <div class="vids">
+          <div class="vid" data-yt="EDVKxSNdSic"><div class="vid-thumb"><span class="vid-play">▶</span><span class="vid-badge">Illumina · official</span><b>Overview of Illumina Sequencing by Synthesis Workflow</b><small>XLEAP-SBS chemistry · 2025</small></div>
+            <div class="vid-acts"><button class="btn btn-primary" data-play>▶ Play here</button><a class="btn btn-ghost-dark" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=EDVKxSNdSic">Watch on YouTube ↗</a></div></div>
+          <div class="vid" data-yt="fCd6B5HRaZ8"><div class="vid-thumb alt"><span class="vid-play">▶</span><span class="vid-badge">Illumina · official</span><b>Illumina Sequencing by Synthesis (Now in 3D)</b><small>Sample prep to data, in 3D</small></div>
+            <div class="vid-acts"><button class="btn btn-primary" data-play>▶ Play here</button><a class="btn btn-ghost-dark" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=fCd6B5HRaZ8">Watch on YouTube ↗</a></div></div>
+        </div>
+        <p class="muted tiny">More videos on the <a href="https://www.illumina.com/company/video-hub/EDVKxSNdSic.html" target="_blank" rel="noopener">Illumina Video Hub ↗</a></p>
+      </div>
+      <div class="reveal" data-toolstrip="planner" data-title="Free lab tools for Sequencing"></div>
+      <div class="ack ack-mini reveal"><div><h3>Acknowledge the core</h3><p>Please include this in publications and presentations that use this service. It supports our NEI reporting.</p><blockquote data-ack></blockquote></div><button class="btn btn-light copy-ack">Copy statement</button></div>
+    </div>
+    <aside class="sidebar" data-sidebar></aside>
+  </div>
+</section>
+
+<!-- ============ SANGER ============ -->
+<section class="view" id="v-sanger" data-view="sanger" hidden>
+  <div class="page-hero photo" style="--bg:url(img/sanger-run.jpg)"><div class="wrap"><p class="crumb">Sequencing</p><h1>Sanger Sequencing</h1><p>Drop off by 9:00 AM for results the next business day, or by 4:00 PM for results after 1 business day.</p></div></div>
+  <div class="wrap layout">
+    <div class="content">
+      <div class="split reveal">
+        <div>
+          <p>We run Sanger sequencing on an <b>Applied Biosystems SeqStudio Flex</b> genetic analyzer, in single-tube and high-throughput 96-well formats, with difficult-template sequencing available in both.</p>
+          <div class="kpis">
+            <div><b>QV 50.1</b><small>Mean quality score (≈0.0010% error)</small></div>
+            <div><b>&gt;1000 bp</b><small>Typical plasmid read length</small></div>
+            <div><b>Next day</b><small>Results for samples in by 9:00 AM</small></div>
+          </div>
+        </div>
+        <img class="rounded" src="img/sanger-run.jpg" alt="Loading samples into the SeqStudio Flex" loading="lazy">
+      </div>
+
+      <h2 class="reveal">Sample preparation</h2>
+      <div class="accordion reveal">
+        <details open><summary>Sample quality</summary><p>Submit clean, high-quality DNA; contaminants can inhibit the sequencing reaction. <b>Always purify PCR products</b> to remove excess dNTPs. <b>Don't use TE buffer</b> for dilutions, because EDTA inhibits the reaction. Use water or Tris without EDTA.</p></details>
+        <details><summary>Concentration &amp; volume</summary><p>The recommended concentration is usually 20–100 ng/µL. Use <b>one sequencing primer per reaction</b>. Each reaction is <b>20 µL total: 10 µL template + 10 µL primer at 3.2 pmol (2.5 µM)</b>. Use the helper below to find how much template to add.</p></details>
+        <details><summary>Labeling</summary><p>Write the Sample ID clearly on the <b>top of each tube</b>, and use tubes with attached caps. The Sample ID is the tube label (or well coordinate) joined by underscores, with no spaces or special characters, e.g. <code>HS_M13_1F</code> for tube “1F”. For fewer than 48 samples use 8-strip PCR tubes; for more, use a 96-well plate. <b>Leave well H12 empty</b> for our internal control.</p></details>
+        <details><summary>Primer design</summary><p>To optimize sequencing primers, try Primer3Plus or the UCSC Genome Browser primer design tool.</p></details>
+        <details><summary>Troubleshooting</summary><p>If a reaction fails, check for wrong DNA quantification, contamination or poor primer design. Make sure your negative-control PCR is blank and your PCR products have no leftover reagents.</p></details>
+      </div>
+
+      <div class="tool reveal checklist" data-checklist="sanger"></div>
+
+      <div class="tool reveal" id="sangerHelper">
+        <div class="tool-h"><span>🧮</span><h3>Template helper</h3></div>
+        <label>My template is
+          <select id="sangerType"></select>
+        </label>
+        <div class="tool-out" id="sangerOut"></div>
+      </div>
+
+      <h2 class="reveal">How to submit Sanger samples</h2>
+      <div class="reveal" data-flyer="sanger"></div>
+
+      <h2 class="reveal">Prices</h2>
+      <div class="reveal" data-pricetable="Sanger Sequencing"></div>
+      <div class="reveal" data-toolstrip="sanger,ids,cl-sanger" data-title="Free lab tools for Sanger"></div>
+      <div class="ack ack-mini reveal"><div><h3>Acknowledge the core</h3><p>Please include this in publications and presentations that use this service. It supports our NEI reporting.</p><blockquote data-ack></blockquote></div><button class="btn btn-light copy-ack">Copy statement</button></div>
+    </div>
+    <aside class="sidebar" data-sidebar></aside>
+  </div>
+</section>
+
+<!-- ============ NGS ============ -->
+<section class="view" id="v-ngs" data-view="ngs" hidden>
+  <div class="page-hero photo" style="--bg:url(img/sequencer.jpg)"><div class="wrap"><p class="crumb">Sequencing</p><h1>NGS Sequencing</h1><p>Library prep and short-read sequencing on Illumina MiSeq and NovaSeq 6000.</p></div></div>
+  <div class="wrap layout">
+    <div class="content">
+      <p class="reveal">We prep amplicon, whole plasmid, GEDi ocular disease panel, whole genome and RNA libraries. If you've already prepared your libraries, we can load them to your specifications as a sequencing-only project.</p>
+      <div class="choose two reveal">
+        <a href="#seqonly" data-go="seqonly" class="choice"><span>⚡</span><b>Sequencing only</b><small>Includes quantification of your pool, denaturation, sequencing and data delivery by secure cloud link or Dropbox. Library prep, normalization and pooling cost extra.</small></a>
+        <a href="#libprep" data-go="libprep" class="choice"><span>🧫</span><b>Library prep + sequencing</b><small>Includes initial sample QC, library prep, and final QC on TapeStation and Qubit for every sample.</small></a>
+      </div>
+      <div class="split reveal">
+        <div>
+          <h2>Data analysis &amp; delivery</h2>
+          <p>Data is delivered by secure cloud link or Dropbox, depending on size. <b>Illumina DRAGEN v4</b> is available for secondary analysis. For custom analysis, contact the <b>MEEI Bioinformatics Center (MBC)</b>: Senior Bioinformaticist Sudeep Mehrotra, <a id="mbcEmail"></a>.</p>
+          <p><a href="https://oculargenomics.meei.harvard.edu" target="_blank" rel="noopener">Ocular Genomics Institute ↗</a></p>
+        </div>
+        <img class="rounded" src="img/sequencer.jpg" alt="Core staff operating a sequencer" loading="lazy">
+      </div>
+      <div class="video reveal">
+        <h3>New to NGS? Watch how sequencing by synthesis works</h3>
+        <div class="vids">
+          <div class="vid" data-yt="EDVKxSNdSic"><div class="vid-thumb"><span class="vid-play">▶</span><span class="vid-badge">Illumina · official</span><b>Overview of Illumina Sequencing by Synthesis Workflow</b><small>XLEAP-SBS chemistry · 2025</small></div>
+            <div class="vid-acts"><button class="btn btn-primary" data-play>▶ Play here</button><a class="btn btn-ghost-dark" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=EDVKxSNdSic">Watch on YouTube ↗</a></div></div>
+          <div class="vid" data-yt="fCd6B5HRaZ8"><div class="vid-thumb alt"><span class="vid-play">▶</span><span class="vid-badge">Illumina · official</span><b>Illumina Sequencing by Synthesis (Now in 3D)</b><small>Sample prep to data, in 3D</small></div>
+            <div class="vid-acts"><button class="btn btn-primary" data-play>▶ Play here</button><a class="btn btn-ghost-dark" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=fCd6B5HRaZ8">Watch on YouTube ↗</a></div></div>
+        </div>
+        <p class="muted tiny">More videos on the <a href="https://www.illumina.com/company/video-hub/EDVKxSNdSic.html" target="_blank" rel="noopener">Illumina Video Hub ↗</a></p>
+      </div>
+      <div class="learn reveal">
+        <h3>More background on NGS</h3>
+        <div class="learn-grid">
+          <a href="https://www.illumina.com/science/technology/next-generation-sequencing/beginners.html" target="_blank" rel="noopener"><b>NGS basics at Illumina ↗</b><span>Illumina's beginner guide to next-generation sequencing</span></a>
+          <a href="https://www.illumina.com/science/technology/next-generation-sequencing/beginners/ngs-workflow.html" target="_blank" rel="noopener"><b>NGS workflow steps ↗</b><span>Extraction, library prep, sequencing, analysis</span></a>
+          <a href="https://www.illumina.com/science/technology/next-generation-sequencing/beginners/tutorials.html" target="_blank" rel="noopener"><b>NGS tutorials ↗</b><span>Videos and webinars, including planning your first project</span></a>
+        </div>
+      </div>
+      <div class="reveal" data-toolstrip="planner,flowcell" data-title="Free lab tools for NGS"></div>
+      <div class="ack ack-mini reveal"><div><h3>Acknowledge the core</h3><p>Please include this in publications and presentations that use this service. It supports our NEI reporting.</p><blockquote data-ack></blockquote></div><button class="btn btn-light copy-ack">Copy statement</button></div>
+    </div>
+    <aside class="sidebar" data-sidebar></aside>
+  </div>
+</section>
+
+<!-- ============ SEQUENCING ONLY ============ -->
+<section class="view" id="v-seqonly" data-view="seqonly" hidden>
+  <div class="page-hero photo" style="--bg:url(img/lab-1.jpg)"><div class="wrap"><p class="crumb">Sequencing · NGS</p><h1>Sequencing Only</h1><p>You bring a pooled library, and we quantify, denature, sequence and deliver the data.</p></div></div>
+  <div class="wrap layout">
+    <div class="content">
+      <div class="callout info reveal"><div class="callout-ic">ℹ️</div><div><p>Illumina sequencing is sold <b>by flow cell only</b>, not per read. You can multiplex with other investigators to share a flow cell. Samples are grouped by read length, index compatibility and coverage, so sharing can lengthen the wait, but it's usually <b>within 2–3 weeks</b>. Libraries should be at least <b>2 nM</b>, and read minimums are guaranteed only for high-complexity libraries.</p></div></div>
+
+      <div class="tabs reveal" data-tabs>
+        <div class="tablist" role="tablist"><button role="tab" aria-selected="true">MiSeq</button><button role="tab">NovaSeq 6000</button></div>
+        <div class="tabpanel">
+          <div class="grid2">
+            <div>
+              <h3>Output per flow cell</h3>
+              <table class="tbl"><thead><tr><th>Flow cell</th><th>Single reads</th><th>Paired-end reads</th></tr></thead>
+              <tbody><tr><td>Nano v2</td><td>1M</td><td>2M</td></tr><tr><td>Micro v2</td><td>4M</td><td>8M</td></tr><tr><td>v2</td><td>12–15M</td><td>24–30M</td></tr><tr><td>v3</td><td>22–25M</td><td>44–50M</td></tr></tbody></table>
+            </div>
+            <div>
+              <h3>Recommended loading</h3>
+              <table class="tbl"><thead><tr><th>Chemistry</th><th>Final (pM)</th><th>Pool (nM)</th></tr></thead>
+              <tbody><tr><td>Reagent Kit v3</td><td>6–20</td><td>4</td></tr><tr><td>Reagent Kit v2</td><td>6–10</td><td>2–4</td></tr></tbody></table>
+            </div>
+          </div>
+          <h3>Prices</h3><div data-pricetable="MiSeq"></div>
+        </div>
+        <div class="tabpanel" hidden>
+          <div class="grid2">
+            <div>
+              <h3>Output per flow cell</h3>
+              <table class="tbl"><thead><tr><th>Flow cell</th><th>Kits (cycles)</th><th>Single</th><th>Paired-end</th></tr></thead>
+              <tbody><tr><td>SP</td><td>100 · 200 · 300 · 500</td><td>650–800M</td><td>1.3–1.6B</td></tr><tr><td>S1</td><td>100 · 200 · 300</td><td>1.3–1.6B</td><td>2.6–3.2B</td></tr><tr><td>S2</td><td>100 · 200 · 300</td><td>3.3–4.1B</td><td>6.6–8.2B</td></tr><tr><td>S4</td><td>35 · 200 · 300</td><td>8–10B</td><td>16–20B</td></tr></tbody></table>
+            </div>
+            <div>
+              <h3>Recommended loading (standard workflow)</h3>
+              <table class="tbl"><thead><tr><th>Library type</th><th>Final (pM)</th><th>Pool (nM)</th></tr></thead>
+              <tbody><tr><td>PhiX</td><td>250</td><td>1.25</td></tr><tr><td>DNA PCR-free pool</td><td>175–350</td><td>0.875–1.75</td></tr><tr><td>DNA PCR-amplified pool</td><td>300–600</td><td>1.5–3.0</td></tr><tr><td>Single cell</td><td>250–500</td><td>1.25–2.5</td></tr></tbody></table>
+            </div>
+          </div>
+          <p class="muted">Flow cells are ordered when you submit, so allow about <b>1 week for shipping</b>.</p>
+          <h3>Prices</h3><div data-pricetable="NovaSeq 6000"></div>
+        </div>
+      </div>
+      <h2 class="reveal">How to submit your library</h2>
+      <div class="reveal" data-flyer="ngs"></div>
+      <div class="reveal" data-toolstrip="flowcell,molarity,ids,cl-ngs" data-title="Free lab tools for sequencing only"></div>
+      <div class="ack ack-mini reveal"><div><h3>Acknowledge the core</h3><p>Please include this in publications and presentations that use this service. It supports our NEI reporting.</p><blockquote data-ack></blockquote></div><button class="btn btn-light copy-ack">Copy statement</button></div>
+    </div>
+    <aside class="sidebar" data-sidebar></aside>
+  </div>
+</section>
+
+<!-- ============ LIBRARY PREP ============ -->
+<section class="view" id="v-libprep" data-view="libprep" hidden>
+  <div class="page-hero photo" style="--bg:url(img/lab-1.jpg)"><div class="wrap"><p class="crumb">Sequencing · NGS</p><h1>Library Preparation &amp; Sequencing</h1><p>Good data starts with good libraries, and good libraries start with your samples.</p></div></div>
+  <div class="wrap layout">
+    <div class="content">
+      <p class="reveal">We prep libraries for amplicon, plasmid, whole exome, whole genome and selective exon-capture sequencing, including our ocular disease panel. Other library types are available on request. Get in touch early in planning so we can help you meet your goals.</p>
+      <div class="callout warn reveal"><div class="callout-ic">⚠️</div><div><p>Meet the minimum volume and amount for the method you request. <b>We don't accept samples under 10 µL.</b> If you can't meet the requirements, contact staff before submitting. Failed samples are usually re-prepped free if the guidelines were followed. That doesn't apply to low-volume (≤10 µL) or low-concentration (&lt;10 ng/µL) samples.</p></div></div>
+
+      <h2 class="reveal">Sample requirements</h2>
+      <div class="filterbar reveal"><input id="reqFilter" type="search" placeholder="Filter, e.g. RNA, WGS, plasmid…" aria-label="Filter sample requirements"></div>
+      <div class="tbl-wrap reveal"><table class="tbl" id="reqTable"><thead><tr><th>Application</th><th>Min. #</th><th>Library prep</th><th>Material</th><th>Volume</th><th>Insert</th><th>Indexes</th></tr></thead><tbody></tbody></table></div>
+      <p class="muted reveal">Kit information: <a href="https://www.neb.com/en-us/products/next-generation-sequencing-library-preparation" target="_blank" rel="noopener">NEB ↗</a> · <a href="https://sequencing.roche.com/global/en/products/group/kapa-hyperplus-kits.html" target="_blank" rel="noopener">Roche KAPA ↗</a> · <a href="https://www.agilent.com" target="_blank" rel="noopener">Agilent ↗</a> · <a href="https://www.twistbioscience.com" target="_blank" rel="noopener">Twist Bioscience ↗</a></p>
+
+      <h2 class="reveal">How to submit NGS samples</h2>
+      <div class="reveal" data-flyer="ngs"></div>
+      <p class="muted reveal">If these instructions aren't followed, processing may be delayed.</p>
+      <div class="tool reveal" data-ready></div>
+      <div class="tool reveal checklist" data-checklist="ngs"></div>
+
+      <h2 class="reveal">Prices</h2>
+      <div class="reveal" data-pricetable="Library Preparation"></div>
+      <div class="reveal" data-toolstrip="ready,ids,cl-ngs" data-title="Free lab tools for library prep"></div>
+      <div class="ack ack-mini reveal"><div><h3>Acknowledge the core</h3><p>Please include this in publications and presentations that use this service. It supports our NEI reporting.</p><blockquote data-ack></blockquote></div><button class="btn btn-light copy-ack">Copy statement</button></div>
+    </div>
+    <aside class="sidebar" data-sidebar></aside>
+  </div>
+</section>
+
+<!-- ============ INSTRUMENTS ============ -->
+<section class="view" id="v-instruments" data-view="instruments" hidden>
+  <div class="page-hero photo" style="--bg:url(img/bench.jpg)"><div class="wrap"><p class="crumb">Resources</p><h1>Instrumentation</h1><p>Use instruments yourself after training, or have our staff run them for you.</p></div></div>
+  <div class="wrap layout">
+    <div class="content">
+      <div class="callout info reveal"><div class="callout-ic">🎓</div><div><p>You need <b>training</b> before you can schedule self-service runs. Email <a href="mailto:ogicore@meei.harvard.edu">ogicore@meei.harvard.edu</a> for training times. Instrument time is scheduled through the <a target="_blank" rel="noopener" data-order>MGB core site ↗</a>.</p></div></div>
+      <div class="chips reveal" id="instFilters"></div>
+      <div class="inst-grid" id="instGrid"></div>
+
+      <h2 class="reveal">ScreenTape guide (TapeStation 4200)</h2>
+      <p class="reveal">Pick the right ScreenTape for your experiment. Fees are per sample with all reagents included. Each ScreenTape has 16 lanes: 15 samples plus the ladder.</p>
+      <div class="tbl-wrap reveal"><table class="tbl small" id="tapeTable"></table></div>
+
+      <h2 class="reveal">Covaris shearing</h2>
+      <p class="reveal">Nucleic acids only, <b>max 5 µg DNA</b>. Sample volume and concentration depend on the fragment size you want. See the <a href="https://www.covaris.com/le220-plus-focused-ultrasonicator-500569" target="_blank" rel="noopener">Covaris user guidelines ↗</a>.</p>
+      <div class="tbl-wrap reveal"><table class="tbl"><thead><tr><th>Fragment size</th><th>Sample volume</th><th>Covaris reagent</th></tr></thead><tbody><tr><td>175 bp – 1.5 kb</td><td>5–50 µL</td><td>AFA-TUBE (8-strip, 96-well plate)</td></tr><tr><td>150 bp – 1.5 kb</td><td>130 µL</td><td>microTUBE-130</td></tr><tr><td>6 – 20 kb</td><td>150 µL</td><td>g-TUBE</td></tr></tbody></table></div>
+
+      <div class="reveal" data-toolstrip="tape,molarity" data-title="Free lab tools for instrument users"></div>
+      <div class="ack ack-mini reveal"><div><h3>Acknowledge the core</h3><p>Please include this in publications and presentations that use this service. It supports our NEI reporting.</p><blockquote data-ack></blockquote></div><button class="btn btn-light copy-ack">Copy statement</button></div>
+    </div>
+    <aside class="sidebar" data-sidebar></aside>
+  </div>
+</section>
+
+<!-- ============ PRICING / ESTIMATOR ============ -->
+<section class="view" id="v-pricing" data-view="pricing" hidden>
+  <div class="page-hero"><div class="wrap"><p class="crumb">Plan</p><h1>Pricing &amp; Cost Estimator</h1><p>Add up a project before you order. Orders and billing are completed on the MGB core site.</p></div></div>
+  <div class="wrap">
+    <div class="est">
+      <div class="est-left">
+        <div class="tier-toggle" role="radiogroup" aria-label="Price tier" id="tierToggle"></div>
+        <div class="filterbar"><input id="priceSearch" type="search" placeholder="Search services, e.g. Sanger, S4, RNA…" aria-label="Search services"></div>
+        <div id="priceCatalog"></div>
+      </div>
+      <div class="est-right">
+        <div class="cart" id="cart">
+          <h3>Your estimate</h3>
+          <div id="cartItems" class="cart-items"><p class="muted">Add services with <b>+</b> to build an estimate.</p></div>
+          <div class="cart-total"><span>Estimated total</span><b id="cartTotal">$0.00</b></div>
+          <p class="muted tiny">Estimate only. Final charges are set when the core processes your order. Instrument fees and custom work: contact the core.</p>
+          <div class="cart-actions">
+            <button class="btn btn-ghost-dark" id="copyEst">Copy summary</button>
+            <a class="btn btn-ghost-dark" id="mailEst" href="#">Email for a quote</a>
+            <a class="btn btn-primary" target="_blank" rel="noopener" data-order>Order on MGB ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOOLS ============ -->
+<section class="view" id="v-tools" data-view="tools" hidden>
+  <div class="page-hero photo" style="--bg:url(img/bench.jpg)"><div class="wrap"><p class="crumb">Resources</p><h1>Lab Tools</h1><p>Free calculators and checkers to get your samples right before you submit. Pick what you need to do.</p></div></div>
+  <div class="wrap"><div class="tool-picker" id="toolPicker"></div></div>
+  <div class="wrap tools-grid">
+
+    <div class="tool" id="t-flowcell">
+      <div class="tool-h"><span>🧭</span><h3>Flow cell finder</h3></div>
+      <div class="row3">
+        <label>Samples<input type="number" id="fcN" min="1" value="24"></label>
+        <label>Reads per sample (M)<input type="number" id="fcR" min="0.01" step="0.1" value="20"></label>
+        <label>Read length<select id="fcL">
+          <option value="50">1 × 50</option><option value="150">2 × 75</option><option value="200">2 × 100</option><option value="300" selected>2 × 150</option><option value="500">2 × 250</option><option value="600">2 × 300</option>
+        </select></label>
+      </div>
+      <div class="tool-out" id="fcOut"></div>
+      <p class="muted tiny">Uses the low end of Illumina's output ranges and counts paired-end reads. For guidance only; confirm with staff.</p>
+    </div>
+
+    <div class="tool" id="t-molarity">
+      <div class="tool-h"><span>⚗️</span><h3>Library molarity (ng/µL → nM)</h3></div>
+      <div class="row3">
+        <label>Concentration (ng/µL)<input type="number" id="molC" step="0.01" value="5"></label>
+        <label>Avg. fragment size (bp)<input type="number" id="molS" value="400"></label>
+        <label>Target pool (nM)<input type="number" id="molT" step="0.1" value="2"></label>
+      </div>
+      <div class="tool-out" id="molOut"></div>
+      <p class="muted tiny">nM = (ng/µL × 10⁶) ÷ (660 × bp). Libraries should be ≥ 2 nM.</p>
+    </div>
+
+    <div class="tool" id="t-ids">
+      <div class="tool-h"><span>🏷️</span><h3>Sample ID generator</h3></div>
+      <div class="row3">
+        <label>Initials<input id="idI" maxlength="5" value="HS"></label>
+        <label>Start #<input type="number" id="idS" min="1" value="1"></label>
+        <label>How many<input type="number" id="idN" min="1" max="384" value="8"></label>
+      </div>
+      <label class="inline"><input type="radio" name="idFmt" value="ngs" checked> NGS (<code>HS_001</code>)</label>
+      <label class="inline"><input type="radio" name="idFmt" value="sanger"> Sanger, plate wells (<code>HS_A01</code>, skips H12)</label>
+      <div class="id-list" id="idOut"></div>
+      <div class="cart-actions"><button class="btn btn-ghost-dark" id="idCopy">Copy list</button><button class="btn btn-ghost-dark" id="idCsv">Download CSV</button></div>
+    </div>
+
+    <div class="tool" id="t-tape">
+      <div class="tool-h"><span>📏</span><h3>ScreenTape picker</h3></div>
+      <div class="row3">
+        <label>Sample<select id="tpK"><option>DNA</option><option>RNA</option></select></label>
+        <label>Largest fragment (bp)<input type="number" id="tpMax" value="600"></label>
+        <label>Concentration<select id="tpC"><option value="std">≥ 0.1 ng/µL (standard)</option><option value="hs">Below that (high sensitivity)</option><option value="gdna">Genomic DNA, 10–100 ng/µL</option></select></label>
+      </div>
+      <div class="tool-out" id="tpOut"></div>
+    </div>
+
+    <div class="tool" id="t-ready" data-ready></div>
+
+    <div class="tool" id="t-sanger">
+      <div class="tool-h"><span>🧮</span><h3>Sanger template helper</h3></div>
+      <label>Template type<select id="sangerType2"></select></label>
+      <div class="tool-out" id="sangerOut2"></div>
+    </div>
+
+    <div class="tool checklist" id="t-cl-sanger" data-checklist="sanger"></div>
+    <div class="tool checklist" id="t-cl-ngs" data-checklist="ngs"></div>
+
+    <div class="tool" id="t-ack">
+      <div class="tool-h"><span>📝</span><h3>Acknowledgement statement</h3></div>
+      <blockquote class="ack-q" id="ackText2"></blockquote>
+      <button class="btn btn-primary copy-ack">Copy statement</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLANNER ============ -->
+<section class="view" id="v-planner" data-view="planner" hidden>
+  <div class="page-hero photo" style="--bg:url(img/lab-2.jpg)"><div class="wrap"><p class="crumb">Plan</p><h1>Project Planner</h1><p>Three questions and you get the right service, what to submit and an estimated cost.</p></div></div>
+  <div class="wrap planner-wrap">
+    <div class="planner" id="planner">
+      <div class="pl-steps" id="plSteps"></div>
+      <div class="pl-body" id="plBody"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FIND US ============ -->
+<section class="view" id="v-find" data-view="find" hidden>
+  <div class="page-hero photo" style="--bg:url(img/lab-2.jpg)"><div class="wrap"><p class="crumb">Visit</p><h1>How to Find Us</h1><p>Two drop-off locations. Pick one, then follow the steps.</p></div></div>
+  <div class="wrap find">
+    <div class="loc-switch" role="tablist" id="locSwitch">
+      <button role="tab" aria-selected="true" data-loc="0"><b>Location 1</b><span>Mass Eye and Ear · Room 822</span></button>
+      <button role="tab" aria-selected="false" data-loc="1"><b>Location 2</b><span>Schepens · Room 364</span></button>
+    </div>
+
+    <div class="walk" data-locpanel="0">
+      <div class="walk-grid">
+        <div class="wcard">
+          <h2>Location 1: Mass Eye and Ear</h2>
+          <p class="muted">243 Charles Street, Boston, MA 02114. Open your maps app for live directions by foot, T, bike or car.</p>
+          <div class="cart-actions">
+            <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Massachusetts%20Eye%20and%20Ear%2C%20243%20Charles%20St%2C%20Boston%2C%20MA%2002114">Google Maps ↗</a>
+            <a class="btn btn-ghost-dark" target="_blank" rel="noopener" href="https://maps.apple.com/?daddr=243+Charles+St,+Boston,+MA+02114&amp;q=Massachusetts+Eye+and+Ear">Apple Maps ↗</a>
+          </div>
+          <h3 class="wsub">Drop-off: 8th floor, Room 822</h3>
+          <ul class="wlist">
+            <li>Review the submission guidelines before dropping off, to avoid delays, and include a hard copy of your submission form.</li>
+            <li>Place bagged samples and your printed form in the bin labeled <b>Sanger</b> (for Sanger samples).</li>
+            <li><b>No loose tubes.</b> Extra sample bags are on the rolling cart beside the freezer.</li>
+            <li>To see the facility or talk to our staff, visit <b>Room 830</b>, across the hall.</li>
+          </ul>
+        </div>
+        <div class="wcard walker" data-walk="0">
+          <svg class="wroute" viewBox="0 0 340 132" role="img" aria-label="Route from the street to Room 822"></svg>
+          <div class="bar"><i></i></div>
+          <div class="wstep" aria-live="polite"><span class="wk"></span><h3></h3><p></p></div>
+          <div class="wnav"><button class="btn btn-ghost-dark" data-wback>Back</button><button class="btn btn-primary" data-wnext>I'm here, next step</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="walk" data-locpanel="1" hidden>
+      <div class="walk-grid">
+        <div class="wcard">
+          <h2>Location 2: Schepens Eye Research Institute</h2>
+          <p class="muted">20 Staniford Street, Boston, MA 02114. Open your maps app for live directions by foot, T, bike or car.</p>
+          <div class="cart-actions">
+            <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Schepens%20Eye%20Research%20Institute%2C%2020%20Staniford%20St%2C%20Boston%2C%20MA%2002114">Google Maps ↗</a>
+            <a class="btn btn-ghost-dark" target="_blank" rel="noopener" href="https://maps.apple.com/?daddr=20+Staniford+St,+Boston,+MA+02114&amp;q=Schepens+Eye+Research+Institute">Apple Maps ↗</a>
+          </div>
+          <h3 class="wsub">Drop-off: 3rd floor, Room 364</h3>
+          <ul class="wlist">
+            <li>Review the submission guidelines before dropping off, to avoid delays, and include a hard copy of your submission form.</li>
+            <li><b>No loose tubes.</b> Use a bag or a plate.</li>
+          </ul>
+        </div>
+        <div class="wcard walker" data-walk="1">
+          <svg class="wroute" viewBox="0 0 340 110" role="img" aria-label="Route from the street to Room 364"></svg>
+          <div class="bar"><i></i></div>
+          <div class="wstep" aria-live="polite"><span class="wk"></span><h3></h3><p></p></div>
+          <div class="wnav"><button class="btn btn-ghost-dark" data-wback>Back</button><button class="btn btn-primary" data-wnext>I'm here, next step</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid2 find-bottom">
+      <div class="wcard">
+        <h2>🕘 Drop-off times</h2>
+        <div class="ftimes" id="findTimes"></div>
+        <p class="muted" id="findStatus"></p>
+        <button class="btn btn-primary" data-open-dates>📅 Next drop-off dates</button>
+      </div>
+      <div class="wcard stuck">
+        <h2>Stuck?</h2>
+        <p class="muted">Visit our staff in <b>Room 830</b> at Location 1, or contact us:</p>
+        <div id="stuckList"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="view" id="v-contact" data-view="contact" hidden>
+  <div class="page-hero photo" style="--bg:url(img/team-freezer.jpg)"><div class="wrap"><p class="crumb">Get in touch</p><h1>Contact Us</h1><p>Tell us about your project. The earlier we talk, the more we can help.</p></div></div>
+  <div class="wrap">
+    <div class="people" id="people"></div>
+    <div class="grid2 contact-grid">
+      <div class="callout"><div class="callout-ic">📍</div><div><h3>Find us</h3><p id="addr"></p><p><b>Drop-off hours:</b> <span id="hrs"></span></p><p class="muted">Drop off in <b>Room 822</b>, 8th floor (elevators at the back of Mass Eye and Ear), or Room 364, 3rd floor, Schepens Eye Research Institute, 20 Staniford St. To meet us, visit Room 830.</p><a class="btn btn-ghost-dark" href="#find" data-go="find">Directions, map &amp; parking →</a></div></div>
+      <div class="callout"><div class="callout-ic">💳</div><div><h3>Ordering &amp; billing</h3><p>Place orders, schedule instruments and enter fund numbers on the MGB Research Core Facilities site.</p><a class="btn btn-primary" target="_blank" rel="noopener" data-order>Go to the OGI core on MGB ↗</a></div></div>
+    </div>
+    <h2>Frequently asked</h2>
+    <div class="accordion" id="faq"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div>
+      <b>OGI Genomics Core</b><br>Ocular Genomics Institute · Mass Eye and Ear<br>A member of Mass General Brigham<br>243 Charles Street, Room 830, Boston, MA 02114
+    </div>
+    <div>
+      <b>Explore</b><br>
+      <a href="#processing" data-go="processing">Sample Processing</a><br><a href="#sanger" data-go="sanger">Sanger</a><br><a href="#ngs" data-go="ngs">NGS</a><br><a href="#instruments" data-go="instruments">Instrumentation</a>
+    </div>
+    <div>
+      <b>Plan &amp; order</b><br>
+      <a href="#pricing" data-go="pricing">Cost estimator</a><br><a href="#planner" data-go="planner">Project planner</a><br><a href="#tools" data-go="tools">Free lab tools</a><br><a href="#find" data-go="find">Find us</a><br><a target="_blank" rel="noopener" data-order>Order on MGB ↗</a>
+    </div>
+    <div class="footer-note">Supported by NIH National Eye Institute Core Grant P30EY014104.<br>© <span id="yr"></span> Mass Eye and Ear. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- Assistant -->
+<button class="chat-fab" id="chatFab" aria-label="Open the Genomics Core assistant"><span class="fab-ic">💬</span><span class="fab-label">Ask the Core</span></button>
+<div class="chat" id="chat" role="dialog" aria-label="Genomics Core assistant" hidden>
+  <div class="chat-h">
+    <div><b>Genomics Core Assistant</b><small>Answers from this website · not for clinical questions</small></div>
+    <button class="chat-x" id="chatClose" aria-label="Close">×</button>
+  </div>
+  <div class="chat-body" id="chatBody" aria-live="polite"></div>
+  <form class="chat-in" id="chatForm"><input id="chatInput" autocomplete="off" placeholder="Ask about prices, drop-off, flow cells…" aria-label="Your question"><button aria-label="Send">➤</button></form>
+</div>
+
+<div class="modal" id="datesModal" hidden>
+  <div class="modal-box" role="dialog" aria-labelledby="datesTitle">
+    <button class="modal-x" data-close-dates aria-label="Close">×</button>
+    <h2 id="datesTitle">📅 Next drop-off dates</h2>
+    <p class="muted" id="datesNow"></p>
+    <div class="sched" id="datesBody"></div>
+    <div class="locs" id="datesLocs"></div>
+    <div class="cart-actions"><a class="btn btn-primary" target="_blank" rel="noopener" data-order>Order on MGB ↗</a><a class="btn btn-ghost-dark" href="#find" data-go="find" data-close-dates>📍 How to find us</a></div>
+    <p class="muted tiny">Dates update automatically (Boston time). Holidays are skipped; confirm with staff around holidays.</p>
+  </div>
+</div>
+<div class="palette" id="palette" hidden>
+  <div class="pal-box" role="dialog" aria-label="Search the site">
+    <input id="palInput" placeholder="Search services, prices, instruments, questions…" autocomplete="off">
+    <div class="pal-list" id="palList"></div>
+    <div class="pal-foot"><span>↑↓ to move · Enter to open · Esc to close</span></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="data.js"></script>
+<script src="illus.js"></script>
+<script src="app.js"></script>
+<script src="features.js"></script>
+</body>
+</html>
